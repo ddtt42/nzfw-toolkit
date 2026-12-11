@@ -130,4 +130,4 @@ This is an independent implementation. It contains no code from other Nikon firm
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL-3.0-only. See [LICENSE](LICENSE).

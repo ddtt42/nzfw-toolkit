@@ -3,7 +3,7 @@ name = "nzfw"
 version = "0.1.0"
 description = "Offline toolkit for Nikon Z-series firmware containers"
 readme = "README.md"
-license = { text = "MIT" }
+license = "GPL-3.0-only"
 requires-python = ">=3.12,<3.14"
 dependencies = ["cryptography>=51"]
 

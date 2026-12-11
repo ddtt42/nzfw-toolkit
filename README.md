@@ -139,4 +139,4 @@ uv run --extra dev pytest -q
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。英文版说明见 [README.en.md](README.en.md)。
+GPL-3.0-only，见 [LICENSE](LICENSE)。英文版说明见 [README.en.md](README.en.md)。
