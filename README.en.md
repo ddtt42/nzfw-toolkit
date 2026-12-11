@@ -122,6 +122,7 @@ uv run --extra dev pytest -q
 - Do not flash modified firmware. The tool cannot guarantee the camera accepts an output, and a bad flash can damage the device.
 - The tool never prints or stores key material in cleartext; keys are supplied by the caller through files.
 - Nikon is a trademark of Nikon Corporation. This project is not affiliated with or endorsed by Nikon.
+- See [LEGAL-NOTES.md](LEGAL-NOTES.md) for a summary of the legal considerations (not legal advice).
 
 ## Credits
 

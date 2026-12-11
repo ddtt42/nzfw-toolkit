@@ -131,6 +131,7 @@ uv run --extra dev pytest -q
 - 不要刷入修改后的固件：本工具不能保证产物可被相机接受，错误刷写可能导致设备损坏。
 - 本工具不读取、不打印、不保存密钥的明文表示；密钥由调用方通过文件提供。
 - Nikon 是 Nikon Corporation 的商标；本项目与 Nikon 无关联，也未获其认可。
+- 更完整的法律资料汇总见 [LEGAL-NOTES.md](LEGAL-NOTES.md)（不构成法律意见）。
 
 ## 致谢
 
