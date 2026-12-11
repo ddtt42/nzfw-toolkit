@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+uv-cache/
+.uv-cache/
+
+# 本地密钥、固件与生成物：绝不提交
+*.bin
+*.bi
+*.pem
+keys/
+firmware/
+out/

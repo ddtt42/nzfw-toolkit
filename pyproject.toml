@@ -1,0 +1,18 @@
+[project]
+name = "nzfw"
+version = "0.1.0"
+description = "Offline toolkit for Nikon Z-series firmware containers"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12,<3.14"
+dependencies = ["cryptography>=51"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
