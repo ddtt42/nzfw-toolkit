@@ -132,6 +132,10 @@ uv run --extra dev pytest -q
 - 本工具不读取、不打印、不保存密钥的明文表示；密钥由调用方通过文件提供。
 - Nikon 是 Nikon Corporation 的商标；本项目与 Nikon 无关联，也未获其认可。
 
+## 致谢
+
+独立实现，与其他 Nikon 固件项目不共享代码；容器事实来自本人持有的固件与公开资料。
+
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MIT，见 [LICENSE](LICENSE)。英文版说明见 [README.en.md](README.en.md)。
