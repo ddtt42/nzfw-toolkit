@@ -133,9 +133,9 @@ uv run --extra dev pytest -q
 - Nikon 是 Nikon Corporation 的商标；本项目与 Nikon 无关联，也未获其认可。
 - 更完整的法律资料汇总见 [LEGAL-NOTES.md](LEGAL-NOTES.md)（不构成法律意见）。
 
-## 致谢
+## 来源说明
 
-独立实现，与其他 Nikon 固件项目不共享代码；容器事实来自本人持有的固件与公开资料。
+本项目为独立实现，不包含其他 Nikon 固件项目的代码；容器格式信息来自本人合法持有的固件与公开资料。
 
 ## 许可
 

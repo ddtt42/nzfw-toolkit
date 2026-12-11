@@ -124,9 +124,9 @@ uv run --extra dev pytest -q
 - Nikon is a trademark of Nikon Corporation. This project is not affiliated with or endorsed by Nikon.
 - See [LEGAL-NOTES.md](LEGAL-NOTES.md) for a summary of the legal considerations (not legal advice).
 
-## Credits
+## Provenance
 
-Independent implementation. No code is shared with other Nikon firmware projects; container facts were established from locally owned firmware and public documentation.
+This is an independent implementation. It contains no code from other Nikon firmware projects; container facts were established from firmware I lawfully own and public documentation.
 
 ## License
 
