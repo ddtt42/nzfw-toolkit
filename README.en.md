@@ -2,8 +2,6 @@
 
 `nzfw` is an offline toolkit for Nikon Z-series firmware containers: parse, decrypt, verify, extract, and repack when key material is supplied.
 
-> N = Nikon / New (new encryption scheme), Z = Z series.
-
 This repository contains tool code only. It does **not** include any keys, vendor firmware, or decrypted output. Supply legally obtained firmware and key material yourself.
 
 ## Supported
